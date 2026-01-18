@@ -1,0 +1,14 @@
+.dark-theme {
+	--background: #1A2F4B;
+	--highlight-dark: #28475C;
+
+	--highlight-light: rgba(47, 136, 134, 1);
+	--highlight-light-80: rgba(47, 136, 134, 0.8);
+	--highlight-light-50: rgba(47, 136, 134, 0.5);
+	--highlight-light-30: rgba(47, 136, 134, 0.3);
+	--highlight-light-20: rgba(47, 136, 134, 0.2);
+
+
+	--text: #84C69B;
+
+}

@@ -1,0 +1,27 @@
+.navigation nav {
+	align-content: center;
+
+	width: 100vw;
+	height: 60px;
+
+	background-color: var(--highlight-dark);
+}
+
+.navigation a {
+	background-color: var(--highlight-light-30);
+
+
+	color: var(--text);
+	font-size: 30px;
+	padding: 3px;
+	margin-left: 10px;
+	text-decoration: none;
+
+	border: 1px;
+	border-radius: 6px;
+}
+
+.navigation a:hover {
+	background-color: var(--highlight-light-50);
+	transition: all 0.3s ease;
+}

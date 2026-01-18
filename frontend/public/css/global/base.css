@@ -1,0 +1,11 @@
+body {
+	background-color: var(--background);
+	color: var(--text);
+
+	padding: 0;
+	margin: 0;
+}
+
+:link {
+	color: var(--text);
+}
